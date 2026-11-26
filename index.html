@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover fashion finds for women, men and kids." />
+  <title>Your Brand | Fashion Finds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">NEW FINDS, GREAT PRICES — SHOP THE LATEST DROPS</div>
+  <header class="site-header">
+    <a class="brand" href="#home">YOUR<span>BRAND</span><small>FASHION FINDS</small></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop">Shop all</a><a href="#shop" data-nav-category="Women">Women</a><a href="#shop" data-nav-category="Men">Men</a><a href="#shop" data-nav-category="Kids">Kids</a><a href="#about">About</a>
+    </nav>
+    <button class="cart-button" id="open-cart" aria-label="Open shopping bag">Bag <span id="cart-count">0</span></button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">STYLE THAT MAKES SENSE</p>
+        <h1>Good style.<br><em>Better finds.</em></h1>
+        <p class="hero-text">Discover handpicked fashion, accessories and special deals for every member of the family.</p>
+        <a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Fashion editorial display"></div>
+      <div class="hero-stamp">CURATED<br>WITH CARE<br>✳</div>
+    </section>
+
+    <section class="benefits" aria-label="Store benefits">
+      <div>✳ Carefully selected finds</div><div>✳ Great-value deals</div><div>✳ Order directly on WhatsApp</div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">THE GOOD STUFF</p><h2>Find your next favourite.</h2></div><p class="section-note">Fresh picks for your everyday wardrobe.</p></div>
+      <div class="shop-controls">
+        <div class="category-tabs" id="category-tabs">
+          <button class="tab active" data-category="All">All items</button><button class="tab" data-category="Women">Women</button><button class="tab" data-category="Men">Men</button><button class="tab" data-category="Kids">Kids</button><button class="tab" data-category="Shoes">Shoes</button><button class="tab" data-category="Bags">Bags</button>
+        </div>
+        <div class="tools"><input id="search" type="search" placeholder="Search products..." aria-label="Search products"><select id="sort" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>No products found. Try another search.</p>
+    </section>
+
+    <section class="promo" id="about"><div class="promo-mark">✳</div><div><p class="eyebrow">A LITTLE ABOUT US</p><h2>Great finds shouldn't<br>be hard to find.</h2></div><p>We look for stylish pieces and special offers, then bring our favourites together in one easy place. Have a question about a size or item? Send us a message.</p><a class="button button-light" id="about-whatsapp" href="#">Chat with us <span>↗</span></a></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home">YOUR<span>BRAND</span><small>FASHION FINDS</small></a><p>© <span id="year"></span> Your Brand. All rights reserved.</p><p>Made for good finds.</p></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag</h2></div><button class="icon-button" id="close-cart" aria-label="Close shopping bag">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="cart-total">EGP 0</strong></div><p class="cart-hint">Delivery fees, if applicable, will be confirmed with you.</p><button class="button button-dark checkout-button" id="checkout">Order via WhatsApp ↗</button></div>
+  </aside>
+  <script src="app.js"></script>
+</body>
+</html>
